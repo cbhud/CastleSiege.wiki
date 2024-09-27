@@ -1,6 +1,3 @@
-
-# Castle Siege Plugin Documentation
-
 ## Introduction
 
 **Castle Siege** is a thrilling Minecraft minigame plugin inspired by Mineplex. Engage in intense battles as Attackers or Defenders, where your objective is either to protect the King or assassinate him. With multiple kits, abilities, and strategic elements, this game is packed with fun for all players.
@@ -21,22 +18,3 @@
 -   **Fully Configurable**: Modify teams, kits, coins, messages, and more.
 -   **Autostart**: Game can automatically begin when enough players join.
 -   **Free Map**: Pre-made map available for download and use.
-
-----------
-
-## Installation Guide
-
-### Requirements:
-
--   Minecraft server running **Spigot** or **Paper** (version 1.17+).
--   Java **17** or later.
--   **Maven** for compiling the plugin (optional for development).
-
-### Steps:
-
-1.  Download the latest Castle Siege JAR from the [releases](https://www.spigotmc.org/resources/castle-siege.115123/) page.
-2.  Place the JAR file into your server’s `plugins/` folder.
-3.  Restart the server to enable the plugin.
-4.  Configure the plugin using the provided configuration files.
-
-----------
